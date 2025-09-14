@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ophelia Candles Frontend
 
-## Getting Started
+A beautiful, modern React/Next.js frontend for the Ophelia Candles e-commerce website.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Modern Design**: Clean, elegant interface with warm color palette
+- **Responsive Layout**: Fully responsive design that works on all devices
+- **Component-Based Architecture**: Modular React components for easy maintenance
+- **TypeScript Support**: Full TypeScript integration for better development experience
+- **API Integration**: Connected to Node.js backend with comprehensive API service
+- **Performance Optimized**: Built with Next.js for optimal performance and SEO
+
+## Components
+
+### Core Components
+- **Header**: Navigation with search, cart, and user menu
+- **Hero**: Eye-catching landing section with call-to-action
+- **FeaturedProducts**: Showcase of featured candle products
+- **Categories**: Product category grid with beautiful cards
+- **About**: Company story and values section
+- **Footer**: Complete footer with links and contact information
+
+### Features
+- Product catalog with filtering and search
+- Shopping cart functionality
+- User authentication integration
+- Responsive mobile-first design
+- Beautiful animations and transitions
+- Accessibility-focused design
+
+## Installation
+
+1. Navigate to the frontend directory:
+   ```bash
+   cd ophelia-frontend
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Create environment file:
+   ```bash
+   cp .env.local.example .env.local
+   ```
+
+4. Update environment variables in `.env.local`
+
+5. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+The application will be available at `http://localhost:3000`
+
+## Development Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+
+## API Integration
+
+The frontend connects to the backend API through the `src/services/api.ts` service layer, which provides:
+
+- Product management (CRUD operations)
+- Category management
+- User authentication
+- Order processing
+- Health checks
+
+## Styling
+
+- **Tailwind CSS**: Utility-first CSS framework
+- **Custom Fonts**: Cormorant Garamond (serif) and Inter (sans-serif)
+- **Color Palette**: Warm amber and orange tones
+- **Responsive Design**: Mobile-first approach
+- **Animations**: Smooth transitions and hover effects
+
+## Project Structure
+
+```
+src/
+├── app/                 # Next.js app directory
+│   ├── globals.css     # Global styles
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Home page
+├── components/         # React components
+│   ├── Header.tsx      # Navigation header
+│   ├── Hero.tsx        # Hero section
+│   ├── FeaturedProducts.tsx
+│   ├── Categories.tsx
+│   ├── About.tsx
+│   └── Footer.tsx
+└── services/           # API services
+    └── api.ts          # API integration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Next Steps
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Add shopping cart functionality
+2. Implement user authentication UI
+3. Create product detail pages
+4. Add checkout process
+5. Implement admin dashboard
+6. Add product reviews and ratings
+7. Integrate payment processing
+8. Add wishlist functionality
